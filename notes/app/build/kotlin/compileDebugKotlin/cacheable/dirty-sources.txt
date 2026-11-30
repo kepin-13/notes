@@ -1,0 +1,10 @@
+D:\notes\app\src\main\java\com\example\notes\data\Belanja.kt
+D:\notes\app\src\main\java\com\example\notes\ui\theme\Color.kt
+D:\notes\app\src\main\java\com\example\notes\data\BelanjaRepository.kt
+D:\notes\app\src\main\java\com\example\notes\ui\theme\Theme.kt
+D:\notes\app\src\main\java\com\example\notes\ui\theme\Type.kt
+D:\notes\app\src\main\java\com\example\notes\MainActivity.kt
+D:\notes\app\src\main\java\com\example\notes\ui\theme\BelanjaEvent.kt
+D:\notes\app\src\main\java\com\example\notes\ui\theme\BelanjaScreen.kt
+D:\notes\app\src\main\java\com\example\notes\ui\theme\BelanjaUiState.kt
+D:\notes\app\src\main\java\com\example\notes\ui\theme\BelanjaViewModel.kt
